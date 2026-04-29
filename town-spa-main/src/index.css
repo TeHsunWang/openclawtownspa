@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 15% 8%;
+
+    --card: 0 0% 99%;
+    --card-foreground: 220 15% 8%;
+
+    --popover: 0 0% 99%;
+    --popover-foreground: 220 15% 8%;
+
+    --primary: 2 52% 47%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 95%;
+    --secondary-foreground: 220 15% 8%;
+
+    --muted: 0 0% 93%;
+    --muted-foreground: 220 8% 46%;
+
+    --accent: 2 40% 93%;
+    --accent-foreground: 220 15% 8%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 89%;
+    --input: 0 0% 89%;
+    --ring: 2 52% 47%;
+
+    --radius: 0.75rem;
+    
+    /* Spa-specific tokens */
+    --spa-cream: 0 0% 97%;
+    --spa-beige: 0 0% 90%;
+    --spa-stone: 220 8% 46%;
+    --spa-sage: 2 40% 80%;
+    --spa-deep-green: 2 52% 37%;
+    --spa-wood: 20 15% 55%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 220 15% 8%;
+    --sidebar-primary: 220 15% 8%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 0 0% 96%;
+    --sidebar-accent-foreground: 220 15% 8%;
+    --sidebar-border: 0 0% 91%;
+    --sidebar-ring: 2 52% 47%;
+  }
+
+  .dark {
+    --background: 220 15% 8%;
+    --foreground: 0 0% 95%;
+
+    --card: 220 12% 12%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 220 12% 12%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 2 52% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 10% 18%;
+    --secondary-foreground: 0 0% 95%;
+
+    --muted: 220 10% 18%;
+    --muted-foreground: 220 8% 60%;
+
+    --accent: 2 30% 20%;
+    --accent-foreground: 0 0% 95%;
+
+    --destructive: 0 70% 40%;
+    --destructive-foreground: 0 0% 95%;
+
+    --border: 220 10% 20%;
+    --input: 220 10% 20%;
+    --ring: 2 52% 55%;
+    
+    --spa-cream: 220 10% 15%;
+    --spa-beige: 220 8% 25%;
+    --spa-stone: 220 8% 50%;
+    --spa-sage: 2 30% 40%;
+    --spa-deep-green: 2 40% 45%;
+    --spa-wood: 20 12% 40%;
+  }
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+  
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant', serif;
+    font-weight: 500;
+  }
+}
+
+@layer utilities {
+  .spa-section {
+    @apply py-20 px-4 md:px-8;
+  }
+  
+  .spa-container {
+    @apply max-w-7xl mx-auto;
+  }
+  
+  .spa-heading {
+    @apply text-4xl md:text-5xl lg:text-6xl font-light tracking-wide text-foreground;
+  }
+  
+  .spa-subheading {
+    @apply text-xl md:text-2xl font-light text-muted-foreground;
+  }
+}

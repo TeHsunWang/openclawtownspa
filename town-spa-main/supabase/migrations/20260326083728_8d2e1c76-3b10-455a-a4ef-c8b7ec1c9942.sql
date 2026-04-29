@@ -1,0 +1,1 @@
+ALTER TABLE public.appointments ADD COLUMN tips_cents integer NOT NULL DEFAULT 0;

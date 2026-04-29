@@ -1,0 +1,1 @@
+UPDATE business_hours SET open_time = '10:00', close_time = '22:00' WHERE day_of_week IN ('monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday');
